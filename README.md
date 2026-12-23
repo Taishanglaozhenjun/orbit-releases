@@ -2,7 +2,11 @@
 
 Windows x64 原生 AI 协作工作台。这里提供正式便携包、版本说明和签名更新清单。
 
-**[下载 Orbit 3.2.1 Windows x64 完整包](https://github.com/Taishanglaozhenjun/orbit-releases/releases/download/v3.2.1/Orbit-3.2.1-Windows-x64.zip)**　·　[最新发布](https://github.com/Taishanglaozhenjun/orbit-releases/releases/latest)
+**[下载 Orbit 3.3.0 Windows x64 完整包](https://github.com/Taishanglaozhenjun/orbit-releases/releases/download/v3.3.0/Orbit-3.3.0-Windows-x64.zip)**　·　[最新发布](https://github.com/Taishanglaozhenjun/orbit-releases/releases/latest)
+
+## Agent 工作区
+
+按 Ctrl + 9 打开项目，选择文件后可提问、确认计划或生成修改。逐文件审阅与撤销，支持多 AI 协作复核。按 Ctrl + 逗号打开设置中心，配置默认模型、思考强度、自定义技能与执行上限。项目模式需要本机可用的模型或接口。远程对话与远程审批保留独立入口。
 
 ## 安装
 
@@ -12,7 +16,7 @@ Windows x64 原生 AI 协作工作台。这里提供正式便携包、版本说�
 
 ## 自动更新
 
-3.2.1 全新安装已内置官方更新源，默认自动下载并在空闲时安装。无需填写仓库地址、登录 GitHub 或另装软件。主机离线时仍可更新。调用主机的 AI 需要主机在线。
+3.3.0 全新安装已内置官方更新源，默认自动下载并在空闲时安装。无需填写仓库地址、登录 GitHub 或另装软件。主机离线时仍可更新。调用主机的 AI 需要主机在线。
 
 工作台启动后会自动检查，保持运行时约每 5 分钟再检查一次。保存好草稿，回到对话首页，关闭窗口收至托盘。更新就绪且空闲约 60 秒后自动安装。任务、对话和审批进行中会推迟安装。完全退出后下次启动再查。
 
@@ -20,9 +24,11 @@ Windows x64 原生 AI 协作工作台。这里提供正式便携包、版本说�
 
 ## 从旧版升级
 
+- 3.2.1 默认支持自动更新，可直接下载签名增量包并在空闲时安装。
+
 - 3.2.0 已订阅本仓库且已开启自动安装，可以收至托盘等待升级。默认仅提醒的用户可按提示安装。
-- 3.2.0 未配置仓库或仍在使用更早版本时，直接下载本页的 3.2.1 完整包即可。增量附件和 `orbit.json` 供工作台自动使用。
+- 3.2.0 未配置仓库或仍在使用更早版本时，直接下载本页的 3.3.0 完整包即可。增量附件和 `orbit.json` 供工作台自动使用。
 
-## 核验 3.2.1
+## 核验 3.3.0
 
-完整包的 SHA-256 为 `4a2b0b99679efeca61a40c8128dee8712c72385e297c19f163ca4552084d2400`。首次安装请从可信来源下载，可用 PowerShell 的 `Get-FileHash` 核对。后续更新会校验发布者签名与文件摘要。
+完整包的 SHA-256 为 `e0e61cb10766f734d4177c8760e7b3ef8e65f46d9b66eadd7b21119f86fe7dc4`。首次安装请从可信来源下载，可用 PowerShell 的 `Get-FileHash` 核对。后续更新会校验发布者签名与文件摘要。
